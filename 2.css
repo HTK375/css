@@ -1,0 +1,21 @@
+div.htkA {
+    background-color: #49efec;
+    height: 100px;
+    width: 100%;
+    padding: 10px;
+    border: 20px solid #000;
+}
+div.htkB {
+    background-color: #41d352;
+    height: 100px;
+    width: 100%;
+    padding: 10px;
+    border: 20px pink;
+    margin-top: 20px;
+    
+}
+p{
+    font-size: 20px;
+    font-family: Arial;
+    color: #5edb73;
+}
